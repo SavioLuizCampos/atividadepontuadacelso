@@ -1,0 +1,77 @@
+/* Cores do Tema Claro (Padrão) */
+:root {
+    --fundo-pagina: #f0f2f5;
+    --fundo-cabecalho: #ffffff;
+    --cor-texto: #333333;
+    --cor-botao: #333333;
+    --texto-botao: #ffffff;
+}
+
+/* Cores do Tema Escuro (Ativado pelo JavaScript) */
+.tema-escuro {
+    --fundo-pagina: #1a1a1a;
+    --fundo-cabecalho: #2d2d2d;
+    --cor-texto: #f0f2f5;
+    --cor-botao: #f0f2f5;
+    --texto-botao: #1a1a1a;
+}
+
+/* Estilos gerais usando as variáveis acima */
+body {
+    background-color: var(--fundo-pagina);
+    color: var(--cor-texto);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    transition: background-color 0.4s, color 0.4s; /* Transição suave */
+}
+
+header {
+    background-color: var(--fundo-cabecalho);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.4s;
+}
+
+h1 {
+    margin: 0;
+}
+
+button {
+    background-color: var(--cor-botao);
+    color: var(--texto-botao);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.4s, color 0.4s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+    justify-content: center;
+}
+
+.galeria img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05); /* Efeito de zoom ao passar o mouse */
+}

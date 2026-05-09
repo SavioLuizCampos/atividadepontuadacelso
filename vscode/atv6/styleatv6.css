@@ -1,0 +1,98 @@
+/* Variáveis de cores para facilitar ajustes */
+:root {
+    --bg-color: #f5f5dc;      /* Bege clássico */
+    --card-bg: #faf9f6;      /* Off-white para os cards */
+    --text-main: #4a4238;    /* Cinza acastanhado */
+    --accent: #d2b48c;       /* Tan / Bege escuro */
+    --title-font: 'Playfair Display', serif;
+    --body-font: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: var(--body-font);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-top: 30px;
+}
+
+header h1 {
+    font-family: var(--title-font);
+    font-size: 2.5rem;
+    color: #5d5448;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-style: italic;
+    color: #8c7e6d;
+}
+
+/* Grid da Galeria */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilização dos Cards */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    filter: sepia(20%); /* Leve toque vintage para combinar com o bege */
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-family: var(--title-font);
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #5d5448;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    color: #7a6f61;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: var(--accent);
+    border-top: 1px solid #e0d8cc;
+}

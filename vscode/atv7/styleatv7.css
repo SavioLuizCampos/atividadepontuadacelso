@@ -1,0 +1,46 @@
+/* Reset básico para remover margens padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f5f5dc; /* Fundo bege para combinar com a galeria */
+}
+
+/* Container principal da navegação */
+.navbar {
+    background-color: #4a4238; /* Fundo escuro para destacar o menu */
+    padding: 20px 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Lista de links usando Flexbox para o alinhamento horizontal */
+.nav-links {
+    list-style: none; /* Remove as bolinhas da lista */
+    display: flex;
+    justify-content: center; /* Centraliza os links no meio da tela */
+    gap: 40px; /* Espaço entre cada link */
+}
+
+/* Para permitir o posicionamento do efeito de sublinhado */
+.nav-links li {
+    position: relative;
+}
+
+/* Estilo dos links (textos) */
+.nav-links a {
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    color: #faf9f6; /* Cor off-white */
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    transition: color 0.3s ease; /* Transição suave na cor */
+}
+
+/* Efeito ao passar o mouse por cima do texto */
+.nav-links a:hover {
+    color: #d2b48c; /* Muda para o tom de bege mais escuro */
+}

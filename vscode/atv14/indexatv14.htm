@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador JavaScript</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        h1 { color: #333; }
+        #valor {
+            font-size: 80px;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #2c3e50;
+        }
+        .botoes {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            transition: transform 0.2s, background-color 0.2s;
+            color: white;
+        }
+        button:active { transform: scale(0.95); }
+        .diminuir { background-color: #e74c3c; }
+        .zerar { background-color: #95a5a6; }
+        .aumentar { background-color: #2ecc71; }
+        button:hover { opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Contador</h1>
+        <div id="valor">0</div>
+        <div class="botoes">
+            <button class="diminuir" id="btn-diminuir">Diminuir</button>
+            <button class="zerar" id="btn-zerar">Zerar</button>
+            <button class="aumentar" id="btn-aumentar">Aumentar</button>
+        </div>
+    </div>
+
+    <script src="scriptatv14.js"></script>
+</body>
+</html>

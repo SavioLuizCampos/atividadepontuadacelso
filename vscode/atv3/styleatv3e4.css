@@ -1,0 +1,181 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ciano-principal: #00bcd4;
+    --ciano-escuro: #00838f;
+    --ciano-claro: #e0f7fa;
+    --texto-escuro: #2c3e50;
+    --texto-suave: #7f8c8d;
+    --branco: #ffffff;
+    --bg-pagina: #f4f7f8;
+    
+    /* Nova variável para sombra no hover do botão */
+    --sombra-botao-hover: rgba(0, 188, 212, 0.4);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-pagina);
+    color: var(--texto-escuro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Logo */
+.logo-container {
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--ciano-escuro);
+    transition: color 0.3s ease; /* Transição suave para o link do logo */
+}
+
+.logo span {
+    color: var(--ciano-principal);
+}
+
+/* --- EFEITO HOVER NO LOGO (Opcional, mas bom para consistência) --- */
+.logo:hover {
+    color: var(--ciano-principal);
+}
+
+/* Card do Formulário */
+.form-card {
+    background: var(--branco);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.form-card h2 {
+    font-size: 1.6rem;
+    color: var(--texto-escuro);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.form-card p {
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Grupos de Input */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--texto-escuro);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    /* Transições suaves para foco */
+    transition: border-color 0.3s, box-shadow 0.3s;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: var(--ciano-principal);
+    box-shadow: 0 0 8px rgba(0, 188, 212, 0.2);
+}
+
+/* Botão Enviar - Estilo Base */
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--ciano-principal);
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    
+    /* Definição de transições suaves para múltiplas propriedades */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+/* --- EFEITO HOVER ATUALIZADO NO BOTÃO ENVIAR --- */
+.btn-enviar:hover {
+    /* Mudar para uma cor mais escura */
+    background-color: var(--ciano-escuro);
+    
+    /* Leve deslocamento para cima para dar sensação de "clicável" */
+    transform: translateY(-3px);
+    
+    /* Adicionar uma sombra difusa na cor da marca para profundidade */
+    box-shadow: 0 5px 15px var(--sombra-botao-hover);
+}
+
+/* Efeito ao clicar (active) para feedback tátil */
+.btn-enviar:active {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px var(--sombra-botao-hover);
+}
+
+/* Rodapé do Formulário */
+.form-footer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.form-footer a {
+    color: var(--ciano-principal);
+    text-decoration: none;
+    font-weight: 600;
+    /* Transição suave para o link */
+    transition: color 0.3s ease;
+}
+
+/* --- EFEITO HOVER ATUALIZADO NO LINK DE LOGIN --- */
+.form-footer a:hover {
+    color: var(--ciano-escuro);
+    text-decoration: underline;
+}
+
+/* Footer da Página */
+footer {
+    margin-top: 30px;
+    font-size: 0.8rem;
+    color: var(--texto-suave);
+}
+
+/* Responsividade para telas muito pequenas */
+@media (max-width: 480px) {
+    .form-card {
+        padding: 25px;
+    }
+}

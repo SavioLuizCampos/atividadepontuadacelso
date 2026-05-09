@@ -1,0 +1,51 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Estilo principal da tabela */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse; /* Remove o espaço duplo entre as bordas */
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra leve */
+    background-color: white;
+}
+
+/* Destaque do cabeçalho */
+thead {
+    background-color: #3498db; /* Cor azul */
+    color: white;
+}
+
+th {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 14px;
+}
+
+/* Espaçamento e bordas nas células */
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+/* Cores alternadas nas linhas (efeito zebra) */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Cinza bem claro nas linhas pares */
+}
+
+/* Efeito extra: destaca a linha ao passar o mouse */
+tbody tr:hover {
+    background-color: #e9f5ff;
+    transition: background-color 0.3s;
+}

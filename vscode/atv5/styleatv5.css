@@ -1,0 +1,138 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ciano-principal: #00bcd4;
+    --ciano-escuro: #00838f;
+    --texto-escuro: #2c3e50;
+    --texto-suave: #7f8c8d;
+    --branco: #ffffff;
+    --bg-fundo: #f0f4f5;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-fundo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+/* Logo */
+.logo-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--ciano-escuro);
+}
+
+.logo span {
+    color: var(--ciano-principal);
+}
+
+/* Card de Login */
+.login-card {
+    background: var(--branco);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.login-card h2 {
+    font-size: 1.5rem;
+    color: var(--texto-escuro);
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.login-card p {
+    font-size: 0.85rem;
+    color: var(--texto-suave);
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Campos de Entrada */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--texto-escuro);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: var(--ciano-principal);
+}
+
+/* Link Esqueci Minha Senha */
+.forgot-password {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    font-size: 0.8rem;
+    color: var(--ciano-principal);
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* Botão Entrar (Sem efeito hover conforme solicitado) */
+.btn-entrar {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--ciano-principal);
+    color: var(--branco);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    /* Note que não há a propriedade 'transition' nem o seletor ':hover' aqui */
+}
+
+/* Rodapé do Login */
+.login-footer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.login-footer a {
+    color: var(--ciano-principal);
+    text-decoration: none;
+    font-weight: 600;
+}
